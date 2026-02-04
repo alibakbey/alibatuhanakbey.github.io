@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ali Batuhan Akbey — Art Portfolio</title>
+  <meta name="description" content="A minimal, professional portfolio showcasing the artwork of Ali Batuhan Akbey." />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Ali Batuhan Akbey</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="about">
+      <h1>Works on Paper & Digital</h1>
+      <p class="lead">A concise, minimal portfolio highlighting select pieces. Click any image to view details.</p>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <!-- Replace the srcs below with your own artwork files in /assets/images/ -->
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1015/1200/800" alt="Artwork 1" loading="lazy" />
+        <figcaption>Untitled — 2024</figcaption>
+      </figure>
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1025/1200/800" alt="Artwork 2" loading="lazy" />
+        <figcaption>Study — 2023</figcaption>
+      </figure>
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1033/1200/800" alt="Artwork 3" loading="lazy" />
+        <figcaption>Composition — 2022</figcaption>
+      </figure>
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1041/1200/800" alt="Artwork 4" loading="lazy" />
+        <figcaption>Sketch — 2021</figcaption>
+      </figure>
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1052/1200/800" alt="Artwork 5" loading="lazy" />
+        <figcaption>Series — 2020</figcaption>
+      </figure>
+      <figure tabindex="0">
+        <img src="https://picsum.photos/id/1062/1200/800" alt="Artwork 6" loading="lazy" />
+        <figcaption>Study II — 2019</figcaption>
+      </figure>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>If you would like to inquire about a piece or commission, email <a href="mailto:hello@your-email.com">hello@your-email.com</a>.</p>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <img class="lightbox__img" src="" alt="" />
+    <p class="lightbox__caption"></p>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
